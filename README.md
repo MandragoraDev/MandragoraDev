@@ -2,7 +2,7 @@
 
 <img src="assets/terminal.svg" width="100%" alt="Terminal en pixel art: Gustavo Villarroel hace webs, tiendas y chatbots. Un pingüino con lentes programa en su laptop.">
 
-**Programo por gusto, y también por encargo.**<br>
+**Me encanta programar! Creemos algo.**<br>
 Estudio Ingeniería de Sistemas en Cochabamba, Bolivia 🇧🇴
 
 [![Instagram](https://img.shields.io/badge/@mandragora.dev-1A1838?style=for-the-badge&logo=instagram&logoColor=F2B84B)](https://instagram.com/mandragora.dev)
@@ -69,6 +69,6 @@ Estoy puliendo varios proyectos para publicarlos con demo. Vuelve en unas semana
 
 <div align="center">
 
-**¿Tienes una idea?** Escríbeme "IDEA" por [Instagram](https://instagram.com/mandragora.dev) y la vemos 🐧
+**¿Tienes una idea?** Escríbeme por [Instagram](https://instagram.com/mandragora.dev) y la vemos 🐧
 
 </div>
